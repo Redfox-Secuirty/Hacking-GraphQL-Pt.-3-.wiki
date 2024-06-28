@@ -13,7 +13,6 @@ To begin with, we’ll use [dirsearch](https://github.com/maurosoria/dirsearch) 
 `Dirsearch Tool`
 
 ![image](https://github.com/Redfox-Secuirty/Hacking-GraphQL-Pt.-3-/assets/173128884/78e8d29c-b59c-43fb-b5b0-886d91b01bf6)
-![image](https://github.com/Redfox-Secuirty/Hacking-GraphQL-Pt.-3-/assets/173128884/92900c20-606f-41de-add8-bb1a35f0605e)
 
 `“Admin” Page`
 
